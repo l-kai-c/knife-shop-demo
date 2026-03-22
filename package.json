@@ -1,0 +1,13 @@
+{
+  "name": "knife-shop-demo",
+  "version": "1.0.0",
+  "description": "ナイフ専用ECサイト - Spec Drift検証用デモアプリ",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
